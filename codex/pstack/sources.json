@@ -1,0 +1,28 @@
+{
+  "revision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
+  "version": "0.15.51",
+  "license": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+  "skills": {
+    "benchmark-checklist": {
+      "SKILL.md": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6"
+    },
+    "blast-radius": {
+      "SKILL.md": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f"
+    },
+    "create-verification-skill": {
+      "references/feature-map-example/create-note.md": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
+      "references/feature-map-example/README.md": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
+      "references/feature-map-example/search.md": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823",
+      "SKILL.md": "d353973547bf8ad8977eca645f4cd4feaed0d32f4b43d1448f906b0a76c4d694"
+    },
+    "maintain-verification-skill": {
+      "SKILL.md": "515c0eaa054b3f6be1b1fb06f2c2f173c80fddb58bbcac57576f89c479bc68e8"
+    },
+    "principle-make-operations-idempotent": {
+      "SKILL.md": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5"
+    },
+    "principle-test-behavior-not-implementation": {
+      "SKILL.md": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d"
+    }
+  }
+}
